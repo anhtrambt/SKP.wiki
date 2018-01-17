@@ -13,10 +13,8 @@ What will happen after running this command?
 - Download the latest WordPress version ad __wp-html__ directory
 - Initiation MySQL as __mysql__ directory
 
-![](https://www.dropbox.com/s/s9hff1c210fup4h/demo-directory.png)
+![command line](https://github.com/anhtrambt/SKP/blob/217dac96c6c78e29e39a406b4a57c3b2a60b8c13/demo-directory.png?raw=true)
 
-Folder structure with docker compose
+![haha](https://github.com/anhtrambt/SKP/blob/217dac96c6c78e29e39a406b4a57c3b2a60b8c13/first-install-WP.png)
 
-![](https://www.dropbox.com/s/jwuw1vnqoulzzwg/first-install-WP.png)
 
-First installation your WordPress site
