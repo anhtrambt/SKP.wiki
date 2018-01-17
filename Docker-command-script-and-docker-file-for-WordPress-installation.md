@@ -13,8 +13,11 @@ What will happen after running this command?
 - Download the latest WordPress version ad __wp-html__ directory
 - Initiation MySQL as __mysql__ directory
 
+
 ![command line](https://github.com/anhtrambt/SKP/blob/217dac96c6c78e29e39a406b4a57c3b2a60b8c13/demo-directory.png?raw=true)
 
 ![haha](https://github.com/anhtrambt/SKP/blob/217dac96c6c78e29e39a406b4a57c3b2a60b8c13/first-install-WP.png)
 
+![haha](https://github.com/anhtrambt/SKP/blob/anhtrambt-images/docker-compose-up-d.png)
 
+What will happen if you type `docker-compose up -d`
