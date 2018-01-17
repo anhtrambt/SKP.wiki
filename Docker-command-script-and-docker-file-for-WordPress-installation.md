@@ -7,7 +7,7 @@
 `docker-compose up [-d]`
 or `docker-compose -f your-docker-file.yml up [-d]`
 
-Strong recommend `up` instead `up -d`, it shows what is running, and you can debug from log lines.
+Strong recommend `up` instead `up -d`, it shows what is running, and you can debug from log screen.
 
 What will happen after running this command? 
 - Download the latest WordPress version ad __wp-html__ directory
